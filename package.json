@@ -1,0 +1,44 @@
+{
+  "name": "nakhonsawan-clinic-inspection",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "wrangler dev",
+    "build": "vite build && tsc --noEmit",
+    "preview": "vite build && wrangler dev",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply clinic-inspection-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply clinic-inspection-db --remote",
+    "db:seed:local": "tsx src/server/db/seed-sql.ts && wrangler d1 execute clinic-inspection-db --local --file=./seed/seed.sql",
+    "db:seed:remote": "tsx src/server/db/seed-sql.ts && wrangler d1 execute clinic-inspection-db --remote --file=./seed/seed.sql",
+    "deploy": "vite build && wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "aws4fetch": "^1.0.20",
+    "drizzle-orm": "^0.41.0",
+    "hono": "^4.7.5",
+    "lucide-react": "^0.483.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.4.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.0.1",
+    "@cloudflare/workers-types": "^4.20250321.0",
+    "@tailwindcss/vite": "^4.0.17",
+    "@types/node": "^22.13.14",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "drizzle-kit": "^0.30.6",
+    "tailwindcss": "^4.0.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.3",
+    "wrangler": "^4.6.0"
+  }
+}

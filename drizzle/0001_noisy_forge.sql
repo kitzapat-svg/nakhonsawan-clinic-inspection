@@ -1,0 +1,1 @@
+ALTER TABLE `assessments` ADD `risk_assessment_json` text DEFAULT '{}' NOT NULL;

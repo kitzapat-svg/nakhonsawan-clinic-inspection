@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798300516224,
+      "tag": "0000_supreme_fabian_cortez",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798384213688,
+      "tag": "0001_noisy_forge",
+      "breakpoints": true
+    }
+  ]
+}

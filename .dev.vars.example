@@ -1,0 +1,12 @@
+# Copy this file to `.dev.vars` for local Cloudflare Workers development with real Backblaze B2.
+# For production, set secrets via:
+#   npx wrangler secret put B2_KEY_ID
+#   npx wrangler secret put B2_APPLICATION_KEY
+#   npx wrangler secret put JWT_SECRET
+
+B2_KEY_ID=your_backblaze_b2_application_key_id
+B2_APPLICATION_KEY=your_backblaze_b2_application_key
+B2_ENDPOINT=https://s3.us-west-004.backblazeb2.com
+B2_REGION=us-west-004
+B2_BUCKET_NAME=nakhonsawan-clinic-photos
+JWT_SECRET=dev-nakhonsawan-ssj-jwt-secret

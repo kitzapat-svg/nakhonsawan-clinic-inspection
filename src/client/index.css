@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "LINE Seed Sans TH", "IBM Plex Sans Thai", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-print: "Sarabun", serif;
+  --color-brand: #00B14F;
+  --color-brand-hover: #009944;
+  --color-brand-soft: #E8F8EE;
+  --color-canvas: #F5F6F8;
+  --color-surface: #FFFFFF;
+  --color-border-subtle: #EBECEF;
+  --color-ink-primary: #1A1D1F;
+  --color-ink-secondary: #687076;
+  --color-ink-muted: #9BA1A6;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F5F6F8;
+    color: #1A1D1F;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Smooth custom scrollbar for horizontal section pills */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Official Government Report Typography (Preview + Print) */
+.official-report-sheet {
+  font-family: "Sarabun", serif;
+  color: #000000;
+  line-height: 1.45;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 14mm 16mm 14mm;
+  }
+
+  html,
+  body {
+    font-family: "Sarabun", serif !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .official-report-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    font-size: 11pt !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  table.official-table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  table.official-table thead {
+    display: table-header-group;
+  }
+
+  table.official-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
