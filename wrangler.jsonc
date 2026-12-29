@@ -13,15 +13,11 @@
     {
       "binding": "DB",
       "database_name": "clinic-inspection-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "a3eef4d7-e678-4985-9b1e-c69e4b7682b0",
       "migrations_dir": "drizzle"
     }
   ],
-  "triggers": {
-    "crons": ["0 2 1 10 *"]
-  },
   "vars": {
-    "JWT_SECRET": "dev-nakhonsawan-ssj-jwt-secret-replace-with-wrangler-secret",
     "CURRENT_FISCAL_YEAR": "2569",
     "APP_ENV": "development",
     "B2_ENDPOINT": "https://s3.us-west-004.backblazeb2.com",
