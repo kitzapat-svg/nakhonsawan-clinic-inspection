@@ -19,7 +19,7 @@
   ],
   "vars": {
     "CURRENT_FISCAL_YEAR": "2569",
-    "APP_ENV": "development",
+    "APP_ENV": "production",
     "B2_ENDPOINT": "https://s3.us-west-004.backblazeb2.com",
     "B2_REGION": "us-west-004",
     "B2_BUCKET_NAME": "nakhonsawan-clinic-photos"
